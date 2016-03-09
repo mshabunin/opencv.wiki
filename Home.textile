@@ -1,5 +1,6 @@
 h1. OpenCV Wiki
 
+test
 
 !http://opencv.org/wp-content/themes/opencv/images/logo.png!
 
